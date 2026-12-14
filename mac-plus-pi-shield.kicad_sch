@@ -5584,7 +5584,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:DMG2301L"
+		(symbol "MacPlusShield:DMP1009UFDF"
 			(pin_names
 				(hide yes)
 			)
@@ -5604,7 +5604,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "DMG2301L"
+			(property "Value" "DMP1009UFDF"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5615,7 +5615,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(property "Footprint" "Package_DFN_QFN:Diodes_UDFN2020-6_Type-F"
 				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5628,7 +5628,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMG2301L.pdf"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP1009UFDF.pdf"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5640,7 +5640,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "-3A Id, -20V Vds, P-Channel MOSFET, SOT-23"
+			(property "Description" "P-channel MOSFET, -12 V, 11 mOhm max at Vgs = -4.5 V, U-DFN2020-6 Type F"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5662,7 +5662,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "Diodes*UDFN2020-6*Type-F*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5673,7 +5673,7 @@
 					)
 				)
 			)
-			(symbol "DMG2301L_0_1"
+			(symbol "DMP1009UFDF_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -5840,7 +5840,44 @@
 					)
 				)
 			)
-			(symbol "DMG2301L_1_1"
+			(symbol "DMP1009UFDF_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -5851,7 +5888,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5869,7 +5906,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5880,6 +5917,7 @@
 				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
+					(hide yes)
 					(name "D"
 						(effects
 							(font
@@ -5887,7 +5925,471 @@
 							)
 						)
 					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "74xGxx:74LVC1G3157"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 5.08 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74LVC1G3157"
+				(at 10.16 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SPDT Analog Switch, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SPDT Analog Switch CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT* SC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74LVC1G3157_1_1"
+				(polyline
+					(pts
+						(xy -7.62 0) (xy -5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -10.16) (xy -5.08 -10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 7.62) (xy 0 6.35) (xy -2.54 5.08) (xy -2.54 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy 0 3.81) (xy -2.54 2.54) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -5.08 5.08) (xy -5.08 0) (xy -5.08 -5.08) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -5.08) (xy 0 -3.81) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy 0 -6.35) (xy -2.54 -7.62) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.794)
+					(radius 0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy -3.81 -0.762) (xy -3.81 -10.16) (xy -5.08 -10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 7.62) (xy 0 6.35) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54) (xy 0 3.81) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -5.08) (xy 0 -3.81) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -5.08) (xy 0 -6.35) (xy 2.54 -7.62) (xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -5.08) (xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -10.16 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74LVC1G3157_2_1"
+				(rectangle
+					(start -2.54 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6290,7 +6792,7 @@
 		)
 		(uuid "1265d1dc-0316-5697-a6c4-6ac463c985fa")
 	)
-	(text "spare gates"
+	(text "Blank during vertical reset and on missing sync"
 		(exclude_from_sim no)
 		(at 139.7 97.79 0)
 		(effects
@@ -6301,7 +6803,7 @@
 		)
 		(uuid "18f00084-ee98-501e-8e27-7569eef176f6")
 	)
-	(text "VSYNC: ~{VSYNC} = NOR(DPI_VSYNC, VS_DEAD).  Low = retrace. Held low when the watchdog expires."
+	(text "VSYNC  /  Low resets vertical sweep."
 		(exclude_from_sim no)
 		(at 139.7 76.2 0)
 		(effects
@@ -6323,7 +6825,7 @@
 		)
 		(uuid "1eb0fce4-e90d-59aa-890b-850356c03e9c")
 	)
-	(text "AUDIO: PCM5102A (2.1 Vrms per channel) -> OPA1622 inverting summer on the Mac +/-12 V -> R11 -> C13 -> J1 pin 4 (SPKR).\nVout = -(R10 / R8) x (L + R) = 2.35 Vrms (6.6 Vpp) at digital full scale; C8 x R10 = 28 kHz low pass.\nR10 sets the level (5k6..6k8 = 2.35..2.86 Vrms): choose after measuring the speaker.\nThe speaker returns to GND on the analog board (050-0074-C: J3-2). C13 (100 uF bipolar) blocks DC.\nAMP_EN low = amplifier off (R13 holds it low at boot).\nUNVERIFIED: speaker impedance (reported 63 ohm, 0.25 W)."
+	(text "AUDIO: PCM5102A (2.1 Vrms per channel) -> OPA1622 inverting summer on the Mac +/-12 V -> R11 -> C13 -> J1 pin 4 (SPKR).\nVout = -(R10 / R8) x (L + R) = 2.35 Vrms (6.6 Vpp) at digital full scale; C8 x R10 = 28 kHz low pass.\nR10 sets the level (5k6..6k8 = 2.35..2.86 Vrms): choose after measuring the speaker.\nThe speaker returns to GND on the analog board (050-0074-C: J3-2). C13 (100 uF bipolar) blocks DC.\nHold AMP_EN low until both amplifier rails are present.\nUNVERIFIED: speaker impedance (reported 63 ohm, 0.25 W)."
 		(exclude_from_sim no)
 		(at 251.46 165.1 0)
 		(effects
@@ -6356,7 +6858,7 @@
 		)
 		(uuid "4b4793dd-06c1-501d-b6ec-f320b6550c06")
 	)
-	(text "HSYNC ONE-SHOT: rising edge of DPI_HSYNC starts an 18 us low pulse (tw = R6 x C5; Mac Plus: 18.45 us).\nOutput idles high, so the horizontal output stage is not driven when the Pi is not sending sync."
+	(text "HSYNC GUARD  /  U2A retriggers for 33 us (R6 x C5).\nIts active-low output triggers U7A once per accepted line."
 		(exclude_from_sim no)
 		(at 124.46 119.38 0)
 		(effects
@@ -6367,7 +6869,7 @@
 		)
 		(uuid "5311226a-f4c9-5902-8a1f-79ad56b95e4f")
 	)
-	(text "POWER: Mac +5 V back-powers the Pi through polyfuse, TVS clamp and an ideal diode\n(ZVD circuit of the Raspberry Pi HAT design guide: P-FET + matched PNP pair).\n+5V = Pi 5 V rail (GPIO pins 2, 4). Do not power the Pi from USB while the Mac is on."
+	(text "POWER: Mac +5 V powers the Pi through polyfuse, TVS clamp and an ideal diode\n(ZVD circuit of the Raspberry Pi HAT design guide: P-FET + matched PNP pair).\n+5V = Pi 5 V rail (GPIO pins 2, 4). Do not power the Pi from USB while the Mac is on."
 		(exclude_from_sim no)
 		(at 25.4 213.36 0)
 		(effects
@@ -6378,7 +6880,7 @@
 		)
 		(uuid "5b9921c9-9340-5195-a011-8b5eac7fa113")
 	)
-	(text "VSYNC WATCHDOG: retriggered by every DPI_VSYNC pulse (tw = R7 x C6 = 27 ms > 16.6 ms frame).\nIf VSYNC stops, VS_DEAD goes high and ~{VSYNC} is held low (vertical integrator stays in reset)."
+	(text "VSYNC WATCHDOG: retriggered by each DPI_VSYNC rising edge (tw = R7 x C6 = 27 ms > 16.6 ms frame).\nIf VSYNC stops, VS_DEAD goes high and ~{VSYNC} is held low (vertical integrator stays in reset)."
 		(exclude_from_sim no)
 		(at 124.46 177.8 0)
 		(effects
@@ -6389,7 +6891,7 @@
 		)
 		(uuid "6304528c-0b84-51fd-ba23-b83e5574b42e")
 	)
-	(text "VIDEO, 1 bit: VID_BUF = NOT(B7).  ~{VIDEO} low = white (analog board U2 74LS38 inverts again).\nJP1 selects the source of J1 pin 1: 1-2 (default, bridged) = 1-bit digital, 2-3 = 4-bit ladder (experimental)."
+	(text "VIDEO  /  B7 high gives white. JP1 selects digital (1-2) or ladder (2-3).\nU8 forces black during vertical reset and on sync loss."
 		(exclude_from_sim no)
 		(at 139.7 46.99 0)
 		(effects
@@ -6400,7 +6902,7 @@
 		)
 		(uuid "6e9a72ef-da64-5a54-84d6-da8cfc194e5f")
 	)
-	(text "Pinout source: Apple schematics 050-0159-A (logic board J8)\nand 050-0074-C (analog board J4); both agree on all 11 positions.\nPosition 2 is the key: no pin on the board, plugged in the cable housing.\nSignals are TTL, active low: ~{VIDEO} low = white, sync low = retrace.\n\nUNVERIFIED: connector family and pitch (Molex KK 396, 3.96 mm, header\n26-60-4110) come from forum reports only. Measure the harness\n(10 pitches = 39.6 mm) before ordering/soldering J1."
+	(text "Pinout source: Apple schematics 050-0159-A (logic board J8)\nand 050-0074-C (analog board J4); both agree on all 11 positions.\nPosition 2 is the key: no pin on the board, plugged in the cable housing.\nSignals are TTL, active low: ~{VIDEO} low = white, sync low = retrace.\n\nVerify the keyed harness and 3.96 mm pitch (39.6 mm across ten spaces)."
 		(exclude_from_sim no)
 		(at 264.16 90.17 0)
 		(effects
@@ -6422,7 +6924,7 @@
 		)
 		(uuid "a22c4e86-7e28-5bb7-b639-5f767eee980d")
 	)
-	(text "DPI (ALT2, 24-bit format 7), muxed by mac-plus-dpi-overlay.dts:\nGPIO2 = VSYNC, GPIO3 = HSYNC, GPIO8..11 = blue B4..B7.\nI2S (hifiberry-dac): GPIO18 = BCLK, GPIO19 = LRCLK, GPIO21 = DOUT.\nGPIO26 = AMP_EN: high enables the speaker amplifier (low at boot).\nBoth syncs must be configured ACTIVE-HIGH (see README).\nUNVERIFIED: DPI + I2S coexistence, sync polarity, pixel clock.\nCheck TP1..TP3 with a scope before connecting the analog board."
+	(text "DPI ALT2, RGB888  /  GPIO2 VSYNC, GPIO3 HSYNC, GPIO8..11 blue B4..B7.\nUse active-high sync and the six-pin DPI mux.\nI2S uses GPIO18..21 including the unused data input on GPIO20.\nGPIO26 enables U3. Keep it low unless both amplifier rails are present.\nCheck TP1..TP3 with the harness disconnected."
 		(exclude_from_sim no)
 		(at 25.4 165.1 0)
 		(effects
@@ -6484,12 +6986,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e78e4f7-e884-5c2a-88a3-8fccf093619e")
-	)
-	(junction
-		(at 149.86 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "222502e7-4e9f-58b4-900e-c4e57607c841")
 	)
 	(junction
 		(at 292.1 228.6)
@@ -6598,12 +7094,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a07d25d-8a2a-55c2-a47b-c93fac56c758")
-	)
-	(junction
-		(at 177.8 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dc51e61-b8b3-5503-9f55-48e889b937d6")
 	)
 	(junction
 		(at 68.58 73.66)
@@ -6744,10 +7234,6 @@
 		(uuid "fea56c8c-9860-559d-b543-9f572b0788d3")
 	)
 	(no_connect
-		(at 167.64 106.68)
-		(uuid "032cddd5-db3b-58f6-912b-8d16fb841f30")
-	)
-	(no_connect
 		(at 172.72 200.66)
 		(uuid "038e6318-8da3-535d-9eb0-0c92125ad507")
 	)
@@ -6796,10 +7282,6 @@
 		(uuid "9cc0b895-7152-5792-81b6-a81007533c7e")
 	)
 	(no_connect
-		(at 195.58 106.68)
-		(uuid "b2fea807-49b7-5a3f-abc8-8d3fec1fb087")
-	)
-	(no_connect
 		(at 83.82 127)
 		(uuid "b5376da1-59e3-5464-a189-a4c2872b32b4")
 	)
@@ -6838,36 +7320,6 @@
 	(no_connect
 		(at 43.18 88.9)
 		(uuid "fc336034-1899-5021-aef7-c0265a1c69b4")
-	)
-	(wire
-		(pts
-			(xy 186.69 152.4) (xy 198.12 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "004de289-6ab5-5696-a2c8-c0d883671454")
-	)
-	(wire
-		(pts
-			(xy 172.72 152.4) (xy 173.99 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "010094e4-f8ef-567f-adb6-6fcd9a79a70b")
-	)
-	(wire
-		(pts
-			(xy 152.4 109.22) (xy 149.86 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0195fc27-7e8f-554a-bfc7-428e63ea1f42")
 	)
 	(wire
 		(pts
@@ -6938,16 +7390,6 @@
 			(type default)
 		)
 		(uuid "0a70123f-2d86-5b86-ad9b-52ab96593a2e")
-	)
-	(wire
-		(pts
-			(xy 180.34 109.22) (xy 177.8 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b2efd9d-c80b-5d45-9949-c2b5fd36fe45")
 	)
 	(wire
 		(pts
@@ -7261,16 +7703,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 68.58) (xy 203.2 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34be0b0a-05e8-5bf4-b591-e8b9171b20c3")
-	)
-	(wire
-		(pts
 			(xy 308.61 238.76) (xy 317.5 238.76)
 		)
 		(stroke
@@ -7501,16 +7933,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 152.4) (xy 179.07 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ac25812-e65a-55dd-9e0b-bd110c24eb65")
-	)
-	(wire
-		(pts
 			(xy 292.1 228.6) (xy 292.1 238.76)
 		)
 		(stroke
@@ -7528,16 +7950,6 @@
 			(type default)
 		)
 		(uuid "4f897aa1-974e-56b9-8200-91f2158eada7")
-	)
-	(wire
-		(pts
-			(xy 152.4 104.14) (xy 149.86 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "524f6ad0-d06d-5cf9-93d6-5d52df7ce461")
 	)
 	(wire
 		(pts
@@ -7608,16 +8020,6 @@
 			(type default)
 		)
 		(uuid "58e9a504-16fd-5661-93d5-45f75aa5639c")
-	)
-	(wire
-		(pts
-			(xy 177.8 104.14) (xy 177.8 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5938b805-80d5-5713-ad75-24c0631a4dcd")
 	)
 	(wire
 		(pts
@@ -8021,16 +8423,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 104.14) (xy 177.8 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80663012-3f27-57bc-b97a-31c7b3cd1eb9")
-	)
-	(wire
-		(pts
 			(xy 365.76 101.6) (xy 360.68 101.6)
 		)
 		(stroke
@@ -8281,16 +8673,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 109.22) (xy 149.86 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d34c5a6-d0c4-5949-a1c6-2715142c6bc5")
-	)
-	(wire
-		(pts
 			(xy 254 80.01) (xy 254 71.12)
 		)
 		(stroke
@@ -8371,16 +8753,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 104.14) (xy 149.86 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a948afa0-962a-5428-ac62-c54eacd670ce")
-	)
-	(wire
-		(pts
 			(xy 300.99 200.66) (xy 304.8 200.66)
 		)
 		(stroke
@@ -8418,16 +8790,6 @@
 			(type default)
 		)
 		(uuid "ae6b8952-c293-5853-9e08-d99564236e63")
-	)
-	(wire
-		(pts
-			(xy 181.61 68.58) (xy 189.23 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae9779be-9049-5f0a-8df8-c6badd8c41b2")
 	)
 	(wire
 		(pts
@@ -8658,16 +9020,6 @@
 			(type default)
 		)
 		(uuid "c5f6ec27-c22e-572c-ba7d-c7b41adafee4")
-	)
-	(wire
-		(pts
-			(xy 177.8 109.22) (xy 177.8 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7897112-9149-59b9-b7d9-39f0beabac62")
 	)
 	(wire
 		(pts
@@ -9239,7 +9591,7 @@
 		)
 		(uuid "09c00ef9-1c53-5b7d-aa39-24e407abfe37")
 	)
-	(label "HS_RC"
+	(label "GUARD_RC"
 		(at 130.81 142.24 0)
 		(effects
 			(font
@@ -9589,16 +9941,6 @@
 		)
 		(uuid "5e8ab2a1-fa5b-5d96-a26c-87f43260fb8e")
 	)
-	(label "~{HSYNC}"
-		(at 198.12 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60817574-8f46-5bd5-a539-5cfcad4e03e0")
-	)
 	(label "VNEG"
 		(at 283.21 271.78 0)
 		(effects
@@ -9628,26 +9970,6 @@
 			(justify right bottom)
 		)
 		(uuid "66830246-2d30-5b94-9265-d308fb509b9c")
-	)
-	(label "~{VIDEO}"
-		(at 203.2 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "685095fc-08e4-555d-9f3a-31c5edfb7774")
-	)
-	(label "HS_OS"
-		(at 173.99 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6d7f3aea-e52c-56b0-8277-6d87cf453eb0")
 	)
 	(label "-12V"
 		(at 355.6 210.82 180)
@@ -9910,7 +10232,7 @@
 		(uuid "d8a2cd7f-f099-5e54-9a6e-c9915c6db932")
 	)
 	(label "VID_BUF"
-		(at 168.91 60.96 0)
+		(at 167.64 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11065,7 +11387,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "18k"
+		(property "Value" "33k"
 			(at 134.62 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11120,7 +11442,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1802T5E"
+		(property "MPN" "0603WAF3302T5E"
 			(at 137.16 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -11131,7 +11453,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25810"
+		(property "LCSC" "C4216"
 			(at 137.16 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12310,7 +12632,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:DMG2301L")
+		(lib_id "MacPlusShield:DMP1009UFDF")
 		(at 101.6 236.22 90)
 		(unit 1)
 		(body_style 1)
@@ -12330,7 +12652,7 @@
 				)
 			)
 		)
-		(property "Value" "DMG2305UX"
+		(property "Value" "DMP1009UFDF"
 			(at 101.6 229.235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12340,7 +12662,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN2020-6_Type-F"
 			(at 101.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12351,7 +12673,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMG2305UX.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP1009UFDF.pdf"
 			(at 101.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12362,7 +12684,7 @@
 				)
 			)
 		)
-		(property "Description" "P-channel MOSFET, -20 V, 4.2 A, 52 mOhm @ -4.5 V, SOT-23"
+		(property "Description" "P-channel MOSFET, -12 V, 11 mOhm max at Vgs = -4.5 V, U-DFN2020-6 Type F"
 			(at 101.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12384,7 +12706,7 @@
 				)
 			)
 		)
-		(property "MPN" "DMG2305UX-7"
+		(property "MPN" "DMP1009UFDF-7"
 			(at 101.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12395,7 +12717,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C150470"
+		(property "LCSC" "C493499"
 			(at 101.6 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12407,13 +12729,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "9dd5512f-cdcd-5b3a-850d-b5d31b53e8f0")
+			(uuid "1134add1-acb5-5fb8-95f0-cd99e9b67652")
 		)
 		(pin "2"
-			(uuid "63174bf4-b15e-55a6-ac40-a9fc4e8534d1")
+			(uuid "dd0668a0-de74-5d90-82cb-b76624734b3b")
 		)
 		(pin "3"
-			(uuid "d6230b26-b2a5-53ba-aeca-9074119fff04")
+			(uuid "ce12e0e3-61f4-5beb-afd9-8dd29e6a73fe")
+		)
+		(pin "4"
+			(uuid "9d000cc6-d92f-522a-b413-43b47dde4b20")
+		)
+		(pin "5"
+			(uuid "d8b2fd5a-53c1-5757-beb9-9700669109c1")
+		)
+		(pin "6"
+			(uuid "58d73f7c-c1e0-5225-93d2-5d07f98dc8fb")
+		)
+		(pin "7"
+			(uuid "ce3f100d-ec97-5f27-aa34-3f8f52a7caf7")
+		)
+		(pin "8"
+			(uuid "96f62d4a-d1b1-5731-bce3-16061b91f108")
 		)
 		(instances
 			(project "mac-plus-pi-shield"
@@ -14021,118 +14358,6 @@
 			(project "mac-plus-pi-shield"
 				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 193.04 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "39e6fbd4-9aca-5ccc-ab81-6630e34ef021")
-		(property "Reference" "R3"
-			(at 193.04 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47R"
-			(at 193.04 73.025 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF470JT5E"
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23182"
-			(at 193.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b187ff1a-7f4c-5d39-82ab-2021e7714ad9")
-		)
-		(pin "2"
-			(uuid "2820d029-4b80-5e3b-8aa2-990776772dfc")
-		)
-		(instances
-			(project "mac-plus-pi-shield"
-				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -16678,118 +16903,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 182.88 152.4 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6dd11020-9384-5104-9096-063a86c1f0e8")
-		(property "Reference" "R4"
-			(at 182.88 147.955 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47R"
-			(at 182.88 149.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF470JT5E"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23182"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5693599-2060-5a2a-89e7-4fdc79933afa")
-		)
-		(pin "2"
-			(uuid "fb560e3c-c786-5f0f-b398-42b056363e42")
-		)
-		(instances
-			(project "mac-plus-pi-shield"
-				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MacPlusShield:Mac_Plus_J8")
 		(at 302.26 68.58 0)
 		(unit 1)
@@ -18296,7 +18409,7 @@
 				)
 			)
 		)
-		(property "Value" "2.5A"
+		(property "Value" "3A"
 			(at 55.88 230.505 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18317,7 +18430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf"
 			(at 55.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18328,7 +18441,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC resettable fuse, 2.5 A hold, 5 A trip, 16 V, 1812"
+		(property "Description" "PTC resettable fuse, 3 A hold at 23 C, 5 A trip, 6 V, 1812"
 			(at 55.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18350,7 +18463,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-MSMF250/16X-2"
+		(property "MPN" "MF-MSMF300/6X-2"
 			(at 55.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18361,7 +18474,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C210838"
+		(property "LCSC" ""
 			(at 55.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -22560,84 +22673,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 177.8 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1b6029c-1f2a-5cd0-8ee9-87d9b17def8a")
-		(property "Reference" "#PWR005"
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a4a5e6f-d551-5305-978f-58a4411dcc14")
-		)
-		(instances
-			(project "mac-plus-pi-shield"
-				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
-					(reference "#PWR005")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 254 269.24 270)
 		(unit 1)
 		(body_style 1)
@@ -25718,9 +25753,59 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 172.72 152.4) (xy 175.26 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3a25078-aa95-5abf-92b2-8924608e42bb")
+	)
+	(label "HS_GUARD"
+		(at 175.26 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecb6ce13-4df1-56ab-9bb7-71d0f2ef9a98")
+	)
+	(wire
+		(pts
+			(xy 152.4 109.22) (xy 149.86 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fa177eb-0603-5d40-ae04-b30da57b0c94")
+	)
+	(label "VS_BUF"
+		(at 149.86 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8bc05c69-9d8c-5099-bb9d-82ae99d516c4")
+	)
+	(wire
+		(pts
+			(xy 152.4 104.14) (xy 149.86 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49dfa6d2-ff7e-5f74-8957-54965ff9c1e9")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 149.86 111.76 0)
+		(at 149.86 104.14 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25728,9 +25813,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ff67dd2d-8f9a-55c0-85d1-f005b8bad47e")
+		(uuid "ef616707-fd31-5890-b799-c3cf6426a613")
 		(property "Reference" "#PWR004"
-			(at 149.86 111.76 0)
+			(at 149.86 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25741,7 +25826,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 115.57 0)
+			(at 149.86 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25752,7 +25837,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 111.76 0)
+			(at 149.86 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25763,7 +25848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 111.76 0)
+			(at 149.86 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25774,7 +25859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 111.76 0)
+			(at 149.86 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25785,7 +25870,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a48031ce-bbc8-52da-9774-b164022eb18e")
+			(uuid "4ade3659-1ab7-54c1-811e-1aea17463b63")
 		)
 		(instances
 			(project "mac-plus-pi-shield"
@@ -25795,6 +25880,3369 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 167.64 106.68) (xy 172.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42725f0-f13d-5561-9557-c4d172706d6d")
+	)
+	(wire
+		(pts
+			(xy 172.72 106.68) (xy 172.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ebb4cf5-b3d8-5327-8c54-09d156c39a41")
+	)
+	(wire
+		(pts
+			(xy 172.72 104.14) (xy 180.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d68545-2806-5ce1-aff5-9810f4c3fd93")
+	)
+	(label "VS_BLANK"
+		(at 172.72 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56442943-6e3f-5dd7-b24e-715af8c053ee")
+	)
+	(wire
+		(pts
+			(xy 180.34 109.22) (xy 177.8 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ab59ce7-d436-5484-8c67-5f2605e65dd6")
+	)
+	(label "HS_DEAD"
+		(at 177.8 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7aad818-952f-59c0-be63-6aeddedca6f5")
+	)
+	(wire
+		(pts
+			(xy 195.58 106.68) (xy 198.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb700c6-dae0-5744-b06d-7ecdf097adf5")
+	)
+	(label "VIDEO_OK"
+		(at 198.12 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3b7d025-6348-5ec6-83af-1566521ce5e9")
+	)
+	(symbol
+		(lib_id "74xx:74AHCT123")
+		(at 54.61 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8a3994d-f509-5703-abad-e6f2f70ae0de")
+		(property "Reference" "U7"
+			(at 59.69 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74AHCT123A"
+			(at 59.69 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct123a.pdf"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual retriggerable monostable multivibrator, 5 V, TTL-compatible inputs (tw = 1.0 x R x C)"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AHCT123ADR"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2863817"
+			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6fcfc67-6f75-5662-9288-c6449d7d9ec1")
+		)
+		(pin "2"
+			(uuid "c570e591-efe5-57ad-a369-1beb6ad27ed9")
+		)
+		(pin "3"
+			(uuid "4009711d-5d67-5a74-a98a-bec264e98dbb")
+		)
+		(pin "4"
+			(uuid "4df9f01e-cb54-53e7-b9be-9ca6222d08fd")
+		)
+		(pin "13"
+			(uuid "e82bb2be-3fc6-52ae-811c-ca4c72ba21ad")
+		)
+		(pin "14"
+			(uuid "be009d99-dabe-5632-9ad0-be7d62a79e2d")
+		)
+		(pin "15"
+			(uuid "8c487efd-fa47-5c6a-ae93-f73a6c83e837")
+		)
+		(pin "5"
+			(uuid "96b6df71-67b5-5fa9-be38-e236425095e2")
+		)
+		(pin "6"
+			(uuid "3a90f847-68c8-5f20-84f2-5c5d78dde46a")
+		)
+		(pin "7"
+			(uuid "537c4c8b-f79a-5bdb-b73d-f50154fa037d")
+		)
+		(pin "9"
+			(uuid "b40a5a79-7c81-5a82-b01f-46f5ada0df01")
+		)
+		(pin "10"
+			(uuid "1a04bd87-bd82-542f-9cd9-3eda975b563d")
+		)
+		(pin "11"
+			(uuid "dd279325-141d-554c-bae0-d551cd9eef5c")
+		)
+		(pin "12"
+			(uuid "74c8572c-552b-573b-a1c9-2662cb66fc04")
+		)
+		(pin "8"
+			(uuid "42bb1d9e-f607-51d1-b0ba-e73e2bfdb7a8")
+		)
+		(pin "16"
+			(uuid "31fb581c-bfb7-598e-834c-8ca5959b84c3")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 24.13 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5579e009-3ef1-542c-86c4-8fa1573af054")
+		(property "Reference" "C24"
+			(at 21.59 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1n C0G"
+			(at 21.59 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10C102JB8NNNC"
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163508"
+			(at 24.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "359c056b-f70e-50a1-8ba4-e26fd1df5a76")
+		)
+		(pin "2"
+			(uuid "2fe93a46-af16-55af-906b-2e3bcbf4fc2b")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 31.75 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee708cf7-2656-5c75-a2bc-5ef07c693d3f")
+		(property "Reference" "R27"
+			(at 29.21 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "18k"
+			(at 29.21 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1802T5E"
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25810"
+			(at 31.75 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf076d22-d649-5880-bd2d-b1b0598ecaea")
+		)
+		(pin "2"
+			(uuid "da43e52a-c348-59d5-a5a8-bde5d57e7e69")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 31.75 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f6acd9a-23f2-56bc-bca7-6107a537194e")
+		(property "Reference" "#PWR062"
+			(at 31.75 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 31.75 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 31.75 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd474407-4015-5e75-b0de-55b566b97ad0")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 31.75 25.4) (xy 31.75 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e42171-6616-5266-8ab9-b42f07d69329")
+	)
+	(junction
+		(at 31.75 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1616f44d-6736-5bf2-927c-beefc0796b10")
+	)
+	(wire
+		(pts
+			(xy 24.13 29.21) (xy 31.75 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2064886-9393-51aa-bd52-7908680cfe9b")
+	)
+	(wire
+		(pts
+			(xy 31.75 29.21) (xy 41.91 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8087c7-62db-55e5-83e2-b3c27a32811d")
+	)
+	(label "HS_RC"
+		(at 31.75 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4b9d9e5-4e37-5a77-a744-2e9a0cbe89af")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d75f68f-4f77-5bb7-b13c-1f67328bb624")
+		(property "Reference" "#PWR063"
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 24.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47ff004c-51d3-59b2-82a1-5d812b42d304")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 41.91 31.75) (xy 39.37 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d7e75f2-a0e9-5738-9ba3-fef76630072d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96a55f37-10b1-58ee-9e77-a8e7169e81eb")
+		(property "Reference" "#PWR064"
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22494a79-4270-5bcf-9b91-875ae77ddad6")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 41.91 36.83) (xy 39.37 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26424f0b-198c-5c90-90f5-6e234b568861")
+	)
+	(label "HS_GUARD"
+		(at 39.37 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "56f33306-6c6c-542f-93c4-4c90403d93be")
+	)
+	(wire
+		(pts
+			(xy 41.91 39.37) (xy 41.91 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed916e0-8f8e-5f18-bcb5-639ed977d79a")
+	)
+	(wire
+		(pts
+			(xy 41.91 49.53) (xy 54.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "654d84cc-9289-55a2-b936-fa3bf55481ed")
+	)
+	(wire
+		(pts
+			(xy 54.61 46.99) (xy 54.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e3f4b68-4315-591d-bcd4-e3222cfa87c3")
+	)
+	(junction
+		(at 54.61 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8441dd0-014f-58b5-9259-768283d38a42")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 54.61 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adc8a7ce-2846-5e4e-ac12-2c5beb840f29")
+		(property "Reference" "#PWR065"
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 54.61 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 54.61 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29b1477e-0d9b-5097-a403-65545880fcbf")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 67.31 29.21)
+		(uuid "61946815-d12a-52f6-b38a-bd3b57fe7d68")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 80.01 39.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dd11020-9384-5104-9096-063a86c1f0e8")
+		(property "Reference" "R4"
+			(at 80.01 34.925 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47R"
+			(at 80.01 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF470JT5E"
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23182"
+			(at 80.01 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5693599-2060-5a2a-89e7-4fdc79933afa")
+		)
+		(pin "2"
+			(uuid "fb560e3c-c786-5f0f-b398-42b056363e42")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 67.31 39.37) (xy 76.2 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd41f67-0a40-51e1-b5c7-416f7287c956")
+	)
+	(label "HS_OS"
+		(at 67.31 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89d87cef-616c-50f0-9ea0-5231803bae67")
+	)
+	(wire
+		(pts
+			(xy 83.82 39.37) (xy 87.63 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c19890c-7920-5d3e-8bf5-23e39e8b0448")
+	)
+	(label "~{HSYNC}"
+		(at 87.63 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cde69c10-cbf1-5efb-a08b-db7799ccafb6")
+	)
+	(symbol
+		(lib_id "74xx:74AHCT123")
+		(at 132.08 34.29 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ba4b46f-a5b7-5a1f-a222-fab85214ce14")
+		(property "Reference" "U7"
+			(at 137.16 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74AHCT123A"
+			(at 137.16 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct123a.pdf"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual retriggerable monostable multivibrator, 5 V, TTL-compatible inputs (tw = 1.0 x R x C)"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AHCT123ADR"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2863817"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "05d8d5e3-9a39-51cd-9010-d05a5ad94bb7")
+		)
+		(pin "6"
+			(uuid "b536bfbd-849e-5998-bd81-1f982e55736e")
+		)
+		(pin "7"
+			(uuid "155ad7c4-d685-5452-a7e0-03a807087ae9")
+		)
+		(pin "9"
+			(uuid "09fb52ba-04d6-543f-835e-9b553845fc5a")
+		)
+		(pin "10"
+			(uuid "12f101fc-90ba-5567-82c0-2737a15bbbc6")
+		)
+		(pin "11"
+			(uuid "2f33a229-a4a4-57f3-92c2-7f11904dc2ac")
+		)
+		(pin "12"
+			(uuid "d819219b-eef6-5023-b1ca-bfc50d628192")
+		)
+		(pin "1"
+			(uuid "11877484-cbee-515d-996f-424c79986c88")
+		)
+		(pin "2"
+			(uuid "3ebd3564-35d1-5dc6-b1cd-a2fd7b0736ac")
+		)
+		(pin "3"
+			(uuid "55306bd9-dbc3-544c-9be8-bc416b9819e9")
+		)
+		(pin "4"
+			(uuid "afacf9a0-1119-54db-9596-8181c4f60c0d")
+		)
+		(pin "13"
+			(uuid "b43edf6d-33e7-5175-b954-2937dd0f4c2a")
+		)
+		(pin "14"
+			(uuid "b19e190f-b2a1-5ce2-871a-5df86a9f445c")
+		)
+		(pin "15"
+			(uuid "0d4c76b9-901d-576c-a2d1-09a590dc6d24")
+		)
+		(pin "8"
+			(uuid "a0294c47-65a5-56bc-8b61-809b900f131a")
+		)
+		(pin "16"
+			(uuid "9587f34c-be1b-50fb-8a14-b79dc00f6d39")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "U7")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 101.6 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cfdc7b0-bf20-5734-862c-b36c7e41f73b")
+		(property "Reference" "C25"
+			(at 99.06 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1n C0G"
+			(at 99.06 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10C102JB8NNNC"
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163508"
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f45dc66-1c82-578e-8712-d7cbae1b3924")
+		)
+		(pin "2"
+			(uuid "0ca164ae-be62-5447-8271-8500c7833cf5")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 109.22 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "941bb607-0b52-5a3d-b2dd-3135abb78820")
+		(property "Reference" "R28"
+			(at 106.68 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "68k"
+			(at 106.68 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF6802T5E"
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23231"
+			(at 109.22 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cc2dbdf-1f00-5e19-8fc9-85ddfd53d6d5")
+		)
+		(pin "2"
+			(uuid "a274705d-c271-5ab6-93ae-1b7aff319cd3")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 109.22 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9986e70-b676-579f-822b-277cc02c3246")
+		(property "Reference" "#PWR066"
+			(at 109.22 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 109.22 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 109.22 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "252f4c52-caa6-5f8f-80ab-5383d464da12")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 109.22 25.4) (xy 109.22 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7c623e8-66ed-5d37-80bd-ffa843b1ef1b")
+	)
+	(junction
+		(at 109.22 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8389fe60-c5cf-553a-8076-aa0acd230702")
+	)
+	(wire
+		(pts
+			(xy 101.6 29.21) (xy 109.22 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "534a4fcc-026f-561e-8bed-20a389e4e2be")
+	)
+	(wire
+		(pts
+			(xy 109.22 29.21) (xy 119.38 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fedaa8d-6c97-5571-929f-44c092a93540")
+	)
+	(label "LOSS_RC"
+		(at 109.22 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0db39375-486f-53f0-b4b0-91a460d004d1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61cc7635-2207-5ec5-8cf4-507a1522d19e")
+		(property "Reference" "#PWR067"
+			(at 101.6 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51ad9198-5fba-5316-9b06-f24abe05b617")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 119.38 31.75) (xy 116.84 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "890f031c-197a-51e9-941e-39116461042c")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcfc5599-07c5-5cdd-8372-20c13b27b58a")
+		(property "Reference" "#PWR068"
+			(at 116.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dcaa2e0-a53d-5523-8605-9208b291ca44")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 119.38 36.83) (xy 116.84 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "296ba4cc-892f-5403-83ea-783774081830")
+	)
+	(label "HS_OS"
+		(at 116.84 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fee8c042-062f-5902-a316-d91dc559c270")
+	)
+	(wire
+		(pts
+			(xy 119.38 39.37) (xy 119.38 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "851f555a-66ad-5463-a719-55a98f5b12b1")
+	)
+	(wire
+		(pts
+			(xy 119.38 49.53) (xy 132.08 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "312a9753-57be-5ec3-83b1-01f91049e469")
+	)
+	(wire
+		(pts
+			(xy 132.08 46.99) (xy 132.08 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "636c9ea5-da10-5db6-8275-d621f6672465")
+	)
+	(junction
+		(at 132.08 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48750985-a30e-5470-8a6f-47e3e8414636")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 132.08 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "008a5d61-d677-5ae2-abb9-b0c218f8e225")
+		(property "Reference" "#PWR069"
+			(at 132.08 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 132.08 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 132.08 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1fee1a3-f22c-58d2-8f67-e7f534cc348b")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 144.78 29.21)
+		(uuid "92a8d01c-658e-5ecb-8b14-6cb8b008aac0")
+	)
+	(wire
+		(pts
+			(xy 144.78 39.37) (xy 147.32 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9f000f-c2d6-5224-aee9-39954ed79a99")
+	)
+	(label "HS_DEAD"
+		(at 147.32 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "881a6e94-b7b6-5840-9a18-f6cba66317c0")
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G3157")
+		(at 213.36 60.96 0)
+		(unit 1)
+		(mirror y)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bdc2a3b-4ef9-568d-9d13-973c6ce1f732")
+		(property "Reference" "U8"
+			(at 213.36 51.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74LVC1G3157"
+			(at 213.36 74.295 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g3157.pdf"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT analog switch, 5 V, S low selects B1, S high selects B2"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G3157DBVR"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C10426"
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2e84f2f-9513-5290-a836-eadba3cc980f")
+		)
+		(pin "2"
+			(uuid "ab14d1b4-acc3-58a9-ac6b-82b40bb94d8c")
+		)
+		(pin "3"
+			(uuid "ed2307b8-f42a-5a19-b65e-eb4e1aac0f38")
+		)
+		(pin "4"
+			(uuid "38ba365e-b25b-59f1-aa9f-1af9a5f4acc7")
+		)
+		(pin "5"
+			(uuid "f5f47b8a-5a49-5b48-9605-2fc1b6ae269b")
+		)
+		(pin "6"
+			(uuid "d3d366c9-b9e2-576b-9526-d24b456e679b")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 55.88) (xy 200.66 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8c89fd-4f94-587c-8427-3fced526a055")
+	)
+	(label "VID_SEL"
+		(at 200.66 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "78cceed4-8c70-59ef-8bb0-5990bd890d55")
+	)
+	(wire
+		(pts
+			(xy 203.2 66.04) (xy 201.93 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222d4743-cf29-53a5-9ba6-c1a5c77e30a7")
+	)
+	(wire
+		(pts
+			(xy 201.93 66.04) (xy 201.93 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd81b79-ad2d-5184-9c55-9239222337e2")
+	)
+	(wire
+		(pts
+			(xy 201.93 73.66) (xy 200.66 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a2bf6a6-d4f2-5f16-9d51-2b2d4e70a5da")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 196.85 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16a768e8-fd36-50a9-b584-19546b5f27ff")
+		(property "Reference" "R29"
+			(at 196.85 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 196.85 78.105 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 196.85 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ad17970-89c4-5e24-9b69-d0276f43c1b7")
+		)
+		(pin "2"
+			(uuid "4e8cc7d1-77e5-5648-8d96-817cd9a2a7f0")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 73.66) (xy 191.77 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4a5cea7-7ecd-525b-ab28-e2ba9d04452b")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 191.77 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c393448b-902d-51ac-9eb8-29ca982cecd2")
+		(property "Reference" "#PWR070"
+			(at 191.77 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 191.77 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 191.77 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e10cfba2-a2bd-56f1-9673-0168a5c1444d")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "BLACK"
+		(at 201.93 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "049df226-d799-580d-b48d-2ecc62eaf506")
+	)
+	(wire
+		(pts
+			(xy 223.52 71.12) (xy 226.06 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d76f20f-e836-52a8-b9ec-c6af90818112")
+	)
+	(label "VIDEO_OK"
+		(at 226.06 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0fc7e65-a086-532e-a57e-4715fc547789")
+	)
+	(wire
+		(pts
+			(xy 223.52 60.96) (xy 232.41 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8cfb8e-0bd4-5b81-8b5b-031bd2542003")
+	)
+	(label "VID_OUT"
+		(at 223.52 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32612977-36d1-59cc-b704-7afc8685b0bc")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 236.22 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39e6fbd4-9aca-5ccc-ab81-6630e34ef021")
+		(property "Reference" "R3"
+			(at 236.22 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47R"
+			(at 236.22 65.405 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF470JT5E"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23182"
+			(at 236.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b187ff1a-7f4c-5d39-82ab-2021e7714ad9")
+		)
+		(pin "2"
+			(uuid "2820d029-4b80-5e3b-8aa2-990776772dfc")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 60.96) (xy 242.57 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fcd1cb4-f35c-5952-869a-55135b32bd7b")
+	)
+	(label "~{VIDEO}"
+		(at 242.57 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45025148-70a0-5873-8312-0d6ad1e3a82c")
+	)
+	(symbol
+		(lib_id "74xx:74AHCT123")
+		(at 184.15 30.48 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "333cc9d6-91ed-5915-a181-24507c8074b1")
+		(property "Reference" "U7"
+			(at 179.07 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SN74AHCT123A"
+			(at 179.07 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct123a.pdf"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual retriggerable monostable multivibrator, 5 V, TTL-compatible inputs (tw = 1.0 x R x C)"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AHCT123ADR"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2863817"
+			(at 184.15 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "05447a23-8b4f-5e5b-98d8-2774d4e5cc5c")
+		)
+		(pin "16"
+			(uuid "19cf84f0-5540-574f-ad47-9b4e58dddc57")
+		)
+		(pin "7"
+			(uuid "e9e5147c-3898-57b6-8f0d-fdad70198bbe")
+		)
+		(pin "6"
+			(uuid "f33492eb-bc1c-5b98-aef2-2ebf29a04be6")
+		)
+		(pin "5"
+			(uuid "fa51454b-3e30-5bdf-b85b-d58e55f34db9")
+		)
+		(pin "15"
+			(uuid "53b87157-664d-5af9-9958-c8751cb798c4")
+		)
+		(pin "14"
+			(uuid "bcbbb4cd-9de6-57ec-9e3a-06fd936928c1")
+		)
+		(pin "13"
+			(uuid "295fa351-bef5-5fa0-9324-6df4478200a4")
+		)
+		(pin "4"
+			(uuid "c3d793fd-1b30-5709-a42a-2213e9c42e93")
+		)
+		(pin "3"
+			(uuid "11474361-cbb0-5b51-ac91-d20b971ab1bd")
+		)
+		(pin "2"
+			(uuid "c2ad5e58-34d7-580a-9ae6-3de5fd924aa8")
+		)
+		(pin "1"
+			(uuid "d59a2f06-8990-5581-b7a0-30f7ab34e0c1")
+		)
+		(pin "9"
+			(uuid "96ab441e-76c0-5b05-8b48-f1d7d28d008e")
+		)
+		(pin "10"
+			(uuid "98717250-f381-5d26-82ab-7d21c9fd215b")
+		)
+		(pin "11"
+			(uuid "3516b69e-22e5-500d-85d3-bf70bc6ad1fb")
+		)
+		(pin "12"
+			(uuid "2b365b38-f2ac-528b-a679-c87955a6da2d")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "U7")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 194.31 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82a570d0-d23e-5550-88c7-0f6c0bfae84e")
+		(property "Reference" "C26"
+			(at 196.85 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 196.85 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e660e590-4562-5b29-9c82-da827fe989ef")
+		)
+		(pin "2"
+			(uuid "59710e2c-3def-5698-97a6-ce281a909c44")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 194.31 26.67) (xy 194.31 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8796954-2686-597f-88d3-e4805dff1575")
+	)
+	(wire
+		(pts
+			(xy 194.31 17.78) (xy 184.15 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1bba47-3d74-57a2-8bab-7384ee5dfea0")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 184.15 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c7925ca-0749-5156-ba4c-708363022dbc")
+		(property "Reference" "#PWR071"
+			(at 184.15 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 184.15 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 184.15 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd679cfe-6891-5737-afb4-e3586ed2e999")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 184.15 17.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "723daca4-90c9-568e-889a-9902397c5484")
+	)
+	(wire
+		(pts
+			(xy 194.31 34.29) (xy 194.31 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003396f9-bb4e-5398-adac-6df5e0ca4944")
+	)
+	(wire
+		(pts
+			(xy 194.31 43.18) (xy 184.15 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "753f2095-8f7d-50f8-8359-21125fa7c5a7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c7abd25-45b2-538c-a683-518322979f8e")
+		(property "Reference" "#PWR072"
+			(at 184.15 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2457247a-139e-5de4-a7a7-30700351499a")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 184.15 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25eba81c-4947-5858-99d5-7ed3a368690e")
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G3157")
+		(at 238.76 30.48 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "414d6738-e19f-51a8-bb98-5ced5b72ee5e")
+		(property "Reference" "U8"
+			(at 233.68 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SN74LVC1G3157"
+			(at 233.68 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g3157.pdf"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT analog switch, 5 V, S low selects B1, S high selects B2"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G3157DBVR"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C10426"
+			(at 238.76 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7037343c-dc1b-55d3-b82f-b0844fa022cd")
+		)
+		(pin "2"
+			(uuid "80cbbcdc-550f-5cb4-bc13-71e324f17f85")
+		)
+		(pin "3"
+			(uuid "aa6400f7-7689-5bb0-85a0-86a635463b96")
+		)
+		(pin "4"
+			(uuid "7aaee2c8-fead-532e-9792-eec6f47ed691")
+		)
+		(pin "5"
+			(uuid "e2952a0f-0526-5972-a1bb-8ca13f1770f3")
+		)
+		(pin "6"
+			(uuid "19209245-c0fa-5952-89eb-eb773c2de599")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "U8")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 248.92 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "965ca637-7998-598c-ae23-fc46ab65549d")
+		(property "Reference" "C27"
+			(at 251.46 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 251.46 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d811ced4-63f2-50bf-9c11-e814477b90ea")
+		)
+		(pin "2"
+			(uuid "116230a8-c5dc-5e24-94e0-42737a57b54c")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 26.67) (xy 248.92 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75bb17fc-6cab-53bb-b63d-df44b8a6e8fd")
+	)
+	(wire
+		(pts
+			(xy 248.92 20.32) (xy 238.76 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a1c197a-ef64-5c94-82fb-cafe2037a9bf")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 238.76 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1166024f-db14-5046-87d7-7c607f16ec73")
+		(property "Reference" "#PWR073"
+			(at 238.76 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 238.76 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 238.76 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "767c5674-47ca-5904-a063-f84d230d24d1")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 238.76 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa2ed270-44d0-55f5-970f-d55d3276939c")
+	)
+	(wire
+		(pts
+			(xy 248.92 34.29) (xy 248.92 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd68a73f-3541-5f96-ae9e-9ff483f24959")
+	)
+	(wire
+		(pts
+			(xy 248.92 40.64) (xy 238.76 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22bff85e-e15d-57ae-80b6-8667c202b57b")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "235deb69-ee35-5fc9-9b5d-84682f27f2ee")
+		(property "Reference" "#PWR074"
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16ddd593-8fa4-5860-9ea1-c23df4bab3a4")
+		)
+		(instances
+			(project "mac-plus-pi-shield"
+				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 238.76 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db4b0b0d-b888-54b1-b2df-b9f416a75422")
+	)
+	(text "VIDEO INTERLOCK\nU2A stretches the input to 33 us. Early edges extend that interval.\nU7A drives one 18 us pulse per falling HS_GUARD edge.\nU7B expires 68 us after the last drive pulse starts.\nU1A/C enable U8 only with horizontal activity and VS_BUF high.\nU8 selects +5 V (black) when disabled, for both JP1 positions."
+		(exclude_from_sim no)
+		(at 266.7 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5768026e-9d50-531f-8d4e-7f7c166f08c7")
 	)
 	(sheet_instances
 		(path "/"

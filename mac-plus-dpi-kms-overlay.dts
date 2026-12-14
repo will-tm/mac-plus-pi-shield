@@ -1,0 +1,79 @@
+/*
+ * Macintosh Plus CRT on the Pi 4 or Pi 3B+ (pi3 parameter).
+ * Only sync and blue D4..D7 reach the shield. Keep I2S and AMP_EN free.
+ */
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2835";
+
+	fragment@0 {
+		target = <&gpio>;
+		__overlay__ {
+			macplus_dpi_pins: macplus_dpi_pins {
+				brcm,pins = <2 3 8 9 10 11>;
+				brcm,function = <6>; /* ALT2 */
+				brcm,pull = <0>;
+			};
+		};
+	};
+
+	fragment@1 {
+		target = <&dpi>;
+		__overlay__ {
+			status = "okay";
+			pinctrl-names = "default";
+			pinctrl-0 = <&macplus_dpi_pins>;
+
+			port {
+				macplus_out: endpoint {
+					remote-endpoint = <&macplus_in>;
+				};
+			};
+		};
+	};
+
+	fragment@2 {
+		target-path = "/";
+		__overlay__ {
+			panel {
+				compatible = "panel-dpi";
+				bus-format = <0x100a>; /* MEDIA_BUS_FMT_RGB888_1X24 */
+
+				/* U2 triggers on the rising edge. U7 sets the drive width. */
+				macplus_timing: panel-timing {
+					clock-frequency = <15667200>;
+					hactive = <512>;
+					hfront-porch = <14>;
+					hsync-len = <64>;
+					hback-porch = <114>;
+					hsync-active = <1>;
+					vactive = <342>;
+					vfront-porch = <0>;
+					vsync-len = <4>;
+					vback-porch = <24>;
+					vsync-active = <1>;
+					de-active = <1>;
+					pixelclk-active = <1>;
+				};
+
+				port {
+					macplus_in: endpoint {
+						remote-endpoint = <&macplus_out>;
+					};
+				};
+			};
+		};
+	};
+
+	/* Double the horizontal counts and clock together to preserve the line rate. */
+	__overrides__ {
+		pi3 = <&macplus_timing>, "clock-frequency:0=31334400",
+			<&macplus_timing>, "hactive:0=1024",
+			<&macplus_timing>, "hfront-porch:0=28",
+			<&macplus_timing>, "hsync-len:0=128",
+			<&macplus_timing>, "hback-porch:0=228";
+	};
+};
