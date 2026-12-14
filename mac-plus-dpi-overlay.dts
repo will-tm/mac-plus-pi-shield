@@ -1,0 +1,55 @@
+/*
+ * Macintosh Plus Pi Shield: DPI pin mux.
+ *
+ * Switches only the DPI signals the shield uses to ALT2:
+ *   GPIO 2  LCD_VSYNC
+ *   GPIO 3  LCD_HSYNC
+ *   GPIO 8..11  DPI_D4..D7 = blue bits 4..7 in 24-bit output format 7
+ *
+ * GPIO 0/1 (PCLK, DE) are not connected on the shield and stay unmuxed.
+ * GPIO 4..7 and 12..27 stay free, so I2S (GPIO 18..21) can run in parallel.
+ *
+ * 1-bit video only needs GPIO 11: reduce brcm,pins to <2 3 11> to keep
+ * GPIO 8..10 free as well.
+ *
+ * Build:   dtc -@ -I dts -O dtb -o mac-plus-dpi.dtbo mac-plus-dpi-overlay.dts
+ * Install: copy mac-plus-dpi.dtbo to /boot/firmware/overlays/ (/boot/overlays/
+ *          on older systems) and add "dtoverlay=mac-plus-dpi" to config.txt.
+ */
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2835";
+
+	/* There is no DPI driver node to carry the pinctrl reference in the
+	 * firmware display stack; fb and vc4 are used as in the stock dpi24
+	 * overlay. */
+	fragment@0 {
+		target = <&fb>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&macplus_dpi_pins>;
+		};
+	};
+
+	fragment@1 {
+		target = <&vc4>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&macplus_dpi_pins>;
+		};
+	};
+
+	fragment@2 {
+		target = <&gpio>;
+		__overlay__ {
+			macplus_dpi_pins: macplus_dpi_pins {
+				brcm,pins = <2 3 8 9 10 11>;
+				brcm,function = <6>; /* alt2 */
+				brcm,pull = <0>; /* no pull */
+			};
+		};
+	};
+};
