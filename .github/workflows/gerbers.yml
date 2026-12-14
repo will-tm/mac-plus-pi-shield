@@ -1,0 +1,56 @@
+name: Release Gerbers
+
+on:
+  push:
+    tags: ['**']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check that the tagged commit is on main
+        id: check
+        run: |
+          if git merge-base --is-ancestor HEAD origin/main; then
+            echo "on_main=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping release because the tagged commit is outside main."
+          fi
+
+      - name: Check the design and export fabrication files
+        if: steps.check.outputs.on_main == 'true'
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD:/work" -w /work kicad/kicad:10.0.7-full sh -ec '
+            mkdir -p "$HOME/.config/kicad/10.0"
+            cp /usr/share/kicad/template/*-lib-table "$HOME/.config/kicad/10.0/"
+            board=mac-plus-pi-shield
+            kicad-cli sch erc --exit-code-violations -o /tmp/erc.rpt "$board.kicad_sch" \
+              || { cat /tmp/erc.rpt; exit 1; }
+            kicad-cli pcb drc --refill-zones --schematic-parity --exit-code-violations \
+              -o /tmp/drc.rpt "$board.kicad_pcb" || { cat /tmp/drc.rpt; exit 1; }
+            kicad-cli pcb export gerbers --check-zones --subtract-soldermask \
+              --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts \
+              -o gerbers/ "$board.kicad_pcb"
+            kicad-cli pcb export drill --excellon-separate-th -o gerbers/ "$board.kicad_pcb"
+          '
+
+      - name: Publish the Gerber ZIP
+        if: steps.check.outputs.on_main == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive="mac-plus-pi-shield-${GITHUB_REF_NAME//\//-}-gerbers.zip"
+          zip -j -MM "$archive" gerbers/*.{gtl,gbl,gts,gbs,gto,gbo,gm1,gbrjob} \
+            gerbers/*-{PTH,NPTH}.drl
+          gh release create --verify-tag --notes-from-tag --title "$GITHUB_REF_NAME" \
+            -- "$GITHUB_REF_NAME" "$archive"
