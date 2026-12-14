@@ -1,0 +1,182 @@
+(footprint "C_Elec_Wurth_WCAP-ASNP_8x10.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Würth WCAP-ASNP 8 x 10.5 mm non-polar SMD aluminium electrolytic capacitor, https://www.we-online.com/components/products/datasheet/865250453009.pdf")
+	(tags "capacitor electrolytic nonpolar bipolar WCAP-ASNP")
+	(property "Reference" "REF**"
+		(at 0 -5.3 0)
+		(layer "F.SilkS")
+		(uuid "42dc2532-1146-453a-8054-77a284679381")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Elec_Wurth_WCAP-ASNP_8x10.5mm"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "4d61b2ec-ee3b-432e-ba96-d3a4f4877333")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "941ab17d-c1c3-41dd-b113-cb488a8aa29d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "919c5a9d-776a-47f6-9d00-732dcff974ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.35 -4.35)
+		(end -4.35 -1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b715f50b-98ae-48af-89a2-f9be6c82da97")
+	)
+	(fp_line
+		(start -4.35 -4.35)
+		(end 4.35 -4.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4d90cd2c-9cc8-4211-900d-0293b1ed38c1")
+	)
+	(fp_line
+		(start -4.35 4.35)
+		(end -4.35 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa8049f0-7c52-4b05-b734-34040768df44")
+	)
+	(fp_line
+		(start -4.35 4.35)
+		(end 4.35 4.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6156fb7e-7269-433d-83d3-2320ff1c37f4")
+	)
+	(fp_line
+		(start 4.35 -4.35)
+		(end 4.35 -1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05325dc2-ffa6-4176-bed6-0005376d45af")
+	)
+	(fp_line
+		(start 4.35 4.35)
+		(end 4.35 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a121ea8-d0f9-4570-97fd-5f4bdf12de3b")
+	)
+	(fp_rect
+		(start -5.85 -4.5)
+		(end 5.85 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cbdfa056-1a87-4727-bb93-8fcfa400fe3c")
+	)
+	(fp_rect
+		(start -4.15 -4.15)
+		(end 4.15 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "23136cdd-2946-4e49-97e6-a167beb02266")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fd20d925-6f93-4541-9237-739296da0f1f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "01185246-814c-4d5c-ac9f-786628510d73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.5 0)
+		(size 4.2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7353872d-0f39-4fb8-8d5d-73da994d8cb9")
+	)
+	(pad "2" smd rect
+		(at 3.5 0)
+		(size 4.2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ecd41193-6a02-4cab-8abb-8181f990796b")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_Elec_8x10.2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1.029412)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

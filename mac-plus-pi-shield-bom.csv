@@ -2,7 +2,7 @@
 "C1,C2,C6,C10,C12,C16,C17,C18,C19,C23","100n","Capacitor_SMD:C_0603_1608Metric","YAGEO","CC0603KRX7R9BB104","C14663","Unpolarized capacitor","10",""
 "C3,C4,C9,C11,C20,C21","10u/25V","Capacitor_SMD:C_0805_2012Metric","Samsung","CL21A106KAYNNNE","C15850","Unpolarized capacitor","6",""
 "C5,C8","1n C0G","Capacitor_SMD:C_0603_1608Metric","Samsung","CL10C102JB8NNNC","C163508","Unpolarized capacitor","2",""
-"C13","100u bipolar","Capacitor_SMD:CP_Elec_6.3x7.7","","","","Optional DC-blocking capacitor: 100 uF 16 V bipolar aluminium electrolytic, SMD 6.3 x 7.7 mm. Not fitted; JP2 bridges it.","1","DNP"
+"C13","100u bipolar","MacPlusShield:C_Elec_Wurth_WCAP-ASNP_8x10.5mm","Würth Elektronik","865250453009","","Speaker DC-blocking capacitor, 100 uF 25 V bipolar aluminium electrolytic, SMD 8 x 10.5 mm","1",""
 "C14,C15","2u2","Capacitor_SMD:C_0603_1608Metric","Samsung","CL10A225KO8NNNC","C23630","Unpolarized capacitor","2",""
 "C22","1u","Capacitor_SMD:C_0603_1608Metric","Samsung","CL10A105KB8NNNC","C15849","Unpolarized capacitor","1",""
 "D1","SMAJ5.0A","Diode_SMD:D_SMA","Littelfuse","SMAJ5.0A","C83329","400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)","1",""

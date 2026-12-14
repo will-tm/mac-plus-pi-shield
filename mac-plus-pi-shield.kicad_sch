@@ -4224,195 +4224,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Bridged"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Bridged_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Jumper:SolderJumper_3_Bridged12"
 			(pin_names
 				(offset 0)
@@ -6512,7 +6323,7 @@
 		)
 		(uuid "1eb0fce4-e90d-59aa-890b-850356c03e9c")
 	)
-	(text "AUDIO: PCM5102A (2.1 Vrms per channel) -> OPA1622 inverting summer on the Mac +/-12 V -> 10 R -> J1 pin 4 (SPKR).\nVout = -(R10 / R8) x (L + R) = 2.35 Vrms (6.6 Vpp) at digital full scale; C8 x R10 = 28 kHz low pass.\nR10 sets the level (5k6..6k8 = 2.35..2.86 Vrms): choose after measuring the speaker.\nThe speaker returns to GND on the analog board (050-0074-C: J3-2). The output is DC coupled through JP2;\ncut JP2 and fit C13 (100 uF bipolar) to block DC. AMP_EN low = amplifier off (R13 holds it low at boot).\nUNVERIFIED: speaker impedance (reported 63 ohm, 0.25 W)."
+	(text "AUDIO: PCM5102A (2.1 Vrms per channel) -> OPA1622 inverting summer on the Mac +/-12 V -> R11 -> C13 -> J1 pin 4 (SPKR).\nVout = -(R10 / R8) x (L + R) = 2.35 Vrms (6.6 Vpp) at digital full scale; C8 x R10 = 28 kHz low pass.\nR10 sets the level (5k6..6k8 = 2.35..2.86 Vrms): choose after measuring the speaker.\nThe speaker returns to GND on the analog board (050-0074-C: J3-2). C13 (100 uF bipolar) blocks DC.\nAMP_EN low = amplifier off (R13 holds it low at boot).\nUNVERIFIED: speaker impedance (reported 63 ohm, 0.25 W)."
 		(exclude_from_sim no)
 		(at 251.46 165.1 0)
 		(effects
@@ -6699,12 +6510,6 @@
 		(uuid "51665e72-e338-59c7-ba01-3859d92661fa")
 	)
 	(junction
-		(at 347.98 215.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5843533c-c37a-50c7-b78b-c8234bdac04c")
-	)
-	(junction
 		(at 243.84 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6847,12 +6652,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba55e0e8-427c-5309-bffa-fbd1f2d2282b")
-	)
-	(junction
-		(at 332.74 215.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6fdfab8-cf8e-5d2c-ac28-670ae80acc0b")
 	)
 	(junction
 		(at 200.66 238.76)
@@ -7372,16 +7171,6 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 226.06) (xy 336.55 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "271f4667-61d2-5d4e-bc37-fc37366dcdb5")
-	)
-	(wire
-		(pts
 			(xy 185.42 60.96) (xy 187.96 60.96)
 		)
 		(stroke
@@ -7432,16 +7221,6 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 226.06) (xy 347.98 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bd3c4f6-2eea-5717-812c-3c3bdb85d41c")
-	)
-	(wire
-		(pts
 			(xy 387.35 134.62) (xy 387.35 137.16)
 		)
 		(stroke
@@ -7479,16 +7258,6 @@
 			(type default)
 		)
 		(uuid "31c55b31-4923-574c-a702-a089fefb1c12")
-	)
-	(wire
-		(pts
-			(xy 332.74 215.9) (xy 335.28 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33cfb849-4de2-57f9-a2ce-86c71f323067")
 	)
 	(wire
 		(pts
@@ -7872,16 +7641,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 215.9) (xy 347.98 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c565f44-740d-5095-bcf7-9a9e6d03f3f9")
-	)
-	(wire
-		(pts
 			(xy 213.36 101.6) (xy 210.82 101.6)
 		)
 		(stroke
@@ -8102,7 +7861,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 215.9) (xy 350.52 215.9)
+			(xy 346.71 215.9) (xy 350.52 215.9)
 		)
 		(stroke
 			(width 0)
@@ -8409,16 +8168,6 @@
 			(type default)
 		)
 		(uuid "9232ec95-44fb-5847-ab8a-a73fa05ecf3f")
-	)
-	(wire
-		(pts
-			(xy 332.74 215.9) (xy 332.74 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "945dad4d-f4f9-5ae3-9804-ad59cbfdb976")
 	)
 	(wire
 		(pts
@@ -9032,16 +8781,6 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 226.06) (xy 347.98 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d633a856-3a4b-542f-b8a8-8b6dbfbac4fa")
-	)
-	(wire
-		(pts
 			(xy 388.62 185.42) (xy 386.08 185.42)
 		)
 		(stroke
@@ -9132,7 +8871,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 215.9) (xy 332.74 215.9)
+			(xy 330.2 215.9) (xy 339.09 215.9)
 		)
 		(stroke
 			(width 0)
@@ -15009,17 +14748,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 340.36 226.06 90)
+		(at 342.9 215.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "45f7f931-0389-5675-981e-1bb223f9e53d")
 		(property "Reference" "C13"
-			(at 340.36 231.14 90)
+			(at 342.9 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15029,7 +14768,7 @@
 			)
 		)
 		(property "Value" "100u bipolar"
-			(at 340.36 229.235 90)
+			(at 342.9 219.075 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15038,8 +14777,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 340.36 226.06 0)
+		(property "Footprint" "MacPlusShield:C_Elec_Wurth_WCAP-ASNP_8x10.5mm"
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15049,8 +14788,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 340.36 226.06 0)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/865250453009.pdf"
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15060,8 +14799,8 @@
 				)
 			)
 		)
-		(property "Description" "Optional DC-blocking capacitor: 100 uF 16 V bipolar aluminium electrolytic, SMD 6.3 x 7.7 mm. Not fitted; JP2 bridges it."
-			(at 340.36 226.06 0)
+		(property "Description" "Speaker DC-blocking capacitor, 100 uF 25 V bipolar aluminium electrolytic, SMD 8 x 10.5 mm"
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15071,8 +14810,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
-			(at 340.36 226.06 0)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15082,8 +14821,8 @@
 				)
 			)
 		)
-		(property "MPN" ""
-			(at 340.36 226.06 0)
+		(property "MPN" "865250453009"
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15094,7 +14833,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 340.36 226.06 0)
+			(at 342.9 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25670,85 +25409,6 @@
 			(project "mac-plus-pi-shield"
 				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
 					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 340.36 215.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f5e0c101-3431-55a6-9532-44ef65db0004")
-		(property "Reference" "JP2"
-			(at 340.36 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DC"
-			(at 340.36 212.725 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 340.36 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder jumper, bridged by a track: output DC coupled. Cut it when C13 is fitted."
-			(at 340.36 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a3ba91a5-8d21-5a39-8a9d-3e13d8fe6a48")
-		)
-		(pin "2"
-			(uuid "75cd906e-efea-529a-a7f7-c6239ff7210c")
-		)
-		(instances
-			(project "mac-plus-pi-shield"
-				(path "/c1fe64bd-4593-58e2-b67c-d14d5a178d59"
-					(reference "JP2")
 					(unit 1)
 				)
 			)

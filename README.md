@@ -81,7 +81,7 @@ Pre-Pi 4: use `dpi_timings=1024 0 28 356 0 342 0 0 4 24 0 0 0 60 0 31334400 1`.
 - J2 (2×20 socket) on the bottom; 11 mm M2.5 standoffs. Pull pin 2 from J1 before soldering; trim J1 leads flush.
 - U2 must be TI SN74AHCT123A (R6/R7 assume its timing constant).
 - U3 (OPA1622) exposed pad is on −12 V, not GND.
-- Speaker output is DC coupled. To block DC, cut JP2 and fit C13 (100 µF bipolar).
+- Fit C13 on every board. This 100 µF, 25 V bipolar capacitor ([Würth 865250453009](https://www.we-online.com/components/products/datasheet/865250453009.pdf)) blocks DC to the speaker. Either orientation works.
 - JP1: 1-bit video by default; cut and bridge 2–3 for the experimental grey ladder (likely still B/W on a stock analog board).
 - Never power the Pi from USB with the Mac on.
 
