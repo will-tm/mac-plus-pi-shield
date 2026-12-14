@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 556" width="800" height="556" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="16" y="16" width="180" height="488" rx="14" fill="#f6f8fa"/>
+<text x="36" y="36" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" dominant-baseline="central" letter-spacing="1.4">RASPBERRY PI</text>
+<rect x="260" y="16" width="280" height="488" rx="14" fill="#f6f8fa"/>
+<text x="280" y="36" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" dominant-baseline="central" letter-spacing="1.4">SHIELD</text>
+<rect x="588" y="16" width="196" height="488" rx="14" fill="#f6f8fa"/>
+<text x="608" y="36" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" dominant-baseline="central" letter-spacing="1.4">MAC PLUS</text>
+<rect x="36" y="60" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="52" y="82.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">DPI sync</text>
+<text x="52" y="101.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">GPIO 2, 3</text>
+<clipPath id="k0"><rect x="284" y="60" width="232" height="64" rx="8"/></clipPath>
+<rect x="284" y="60" width="232" height="64" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+<rect x="284" y="60" width="5" height="64" fill="#0891b2" clip-path="url(#k0)"/>
+<text x="303" y="82.5" font-size="14" font-weight="600" fill="#0e7490" text-anchor="start" dominant-baseline="central">Sync</text>
+<text x="303" y="101.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">U1 NOR, U2 18 µs one-shot</text>
+<rect x="608" y="60" width="156" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="624" y="82.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Sweep</text>
+<text x="624" y="101.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">horizontal, vertical</text>
+<rect x="36" y="156" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="52" y="178.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">DPI blue</text>
+<text x="52" y="197.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">GPIO 8–11</text>
+<clipPath id="k1"><rect x="284" y="156" width="232" height="64" rx="8"/></clipPath>
+<rect x="284" y="156" width="232" height="64" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+<rect x="284" y="156" width="5" height="64" fill="#0891b2" clip-path="url(#k1)"/>
+<text x="303" y="178.5" font-size="14" font-weight="600" fill="#0e7490" text-anchor="start" dominant-baseline="central">Video</text>
+<text x="303" y="197.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">1-bit inverter or grey ladder</text>
+<rect x="608" y="156" width="156" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="624" y="178.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Video stage</text>
+<text x="624" y="197.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">drives the CRT</text>
+<rect x="36" y="252" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="52" y="274.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Sound</text>
+<text x="52" y="293.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">I2S, GPIO 26 enable</text>
+<clipPath id="k2"><rect x="284" y="252" width="232" height="64" rx="8"/></clipPath>
+<rect x="284" y="252" width="232" height="64" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+<rect x="284" y="252" width="5" height="64" fill="#0891b2" clip-path="url(#k2)"/>
+<text x="303" y="274.5" font-size="14" font-weight="600" fill="#0e7490" text-anchor="start" dominant-baseline="central">Audio</text>
+<text x="303" y="293.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">PCM5102A, OPA1622</text>
+<rect x="608" y="252" width="156" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="624" y="274.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Speaker</text>
+<text x="624" y="293.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">internal, about 63 Ω</text>
+<rect x="36" y="400" width="140" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="52" y="422.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">5 V rail</text>
+<text x="52" y="441.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">header pins 2, 4</text>
+<clipPath id="k3"><rect x="284" y="400" width="232" height="64" rx="8"/></clipPath>
+<rect x="284" y="400" width="232" height="64" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+<rect x="284" y="400" width="5" height="64" fill="#0891b2" clip-path="url(#k3)"/>
+<text x="303" y="422.5" font-size="14" font-weight="600" fill="#0e7490" text-anchor="start" dominant-baseline="central">Power</text>
+<text x="303" y="441.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">polyfuse, TVS, ideal diode</text>
+<rect x="608" y="400" width="156" height="64" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="624" y="422.5" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start" dominant-baseline="central">Power supply</text>
+<text x="624" y="441.5" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">+5 V, +12 V, −12 V</text>
+<path d="M176 92.0 L284 92.0" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="176" cy="92.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<circle cx="284" cy="92.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="185.2" y="83.0" width="89.6" height="18" rx="9" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="230" y="92.0" font-size="10.5" font-weight="500" fill="#59636e" text-anchor="middle" dominant-baseline="central">HSYNC, VSYNC</text>
+<path d="M176 188.0 L284 188.0" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="176" cy="188.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<circle cx="284" cy="188.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="207.25" y="179.0" width="45.5" height="18" rx="9" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="230" y="188.0" font-size="10.5" font-weight="500" fill="#59636e" text-anchor="middle" dominant-baseline="central">B4–B7</text>
+<path d="M176 284.0 L284 284.0" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="176" cy="284.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<circle cx="284" cy="284.0" r="3.2" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+<rect x="200.95" y="275.0" width="58.1" height="18" rx="9" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="230" y="284.0" font-size="10.5" font-weight="500" fill="#59636e" text-anchor="middle" dominant-baseline="central">I2S, EN</text>
+<path d="M284 432.0 L176 432.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="284" cy="432.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="176" cy="432.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="213.55" y="423.0" width="32.9" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="230" y="432.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">5 V</text>
+<path d="M516 92.0 L608 92.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="516" cy="92.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="608" cy="92.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="523.5" y="83.0" width="77.0" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="562" y="92.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">J1-3, J1-5</text>
+<path d="M516 188.0 L608 188.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="516" cy="188.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="608" cy="188.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="542.4" y="179.0" width="39.2" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="562" y="188.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">J1-1</text>
+<path d="M516 272.0 L608 272.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="516" cy="272.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="608" cy="272.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="542.4" y="263.0" width="39.2" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="562" y="272.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">J1-4</text>
+<path d="M608 432.0 L516 432.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="608" cy="432.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="516" cy="432.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="542.4" y="423.0" width="39.2" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="562" y="432.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">J1-6</text>
+<path d="M608 412.0 L572 412.0 L572 302.0 L516 302.0" fill="none" stroke="#0891b2" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="608" cy="412.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<circle cx="516" cy="302.0" r="3.2" fill="#ffffff" stroke="#0891b2" stroke-width="1.5"/>
+<rect x="530.35" y="352.0" width="83.3" height="18" rx="9" fill="#ffffff" stroke="#0891b2"/>
+<text x="572" y="361.0" font-size="10.5" font-weight="500" fill="#0891b2" text-anchor="middle" dominant-baseline="central">J1-8, J1-10</text>
+<rect x="20" y="525" width="14" height="14" rx="3" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="42" y="532" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">existing hardware</text>
+<rect x="170" y="525" width="14" height="14" rx="3" fill="#ecfeff" stroke="#0891b2"/>
+<rect x="170" y="525" width="4" height="14" rx="1" fill="#0891b2"/>
+<text x="192" y="532" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start" dominant-baseline="central">this shield, J1 harness</text>
+</svg>

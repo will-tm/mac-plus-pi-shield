@@ -745,7 +745,7 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_KK-396_A-41791-0011_1x11_P3.96mm_Vertical.step"
+	(model "${KIPRJMOD}/MacPlusShield.3dshapes/Molex_KK-396_1x11_P3.96mm_Vertical_Pin2Removed.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -1,6 +1,26 @@
+<div align="center">
+
 # Macintosh Plus Pi Shield
 
-Raspberry Pi HAT that replaces the Mac Plus logic board on the analog-board harness: DPI → CRT video, I2S DAC + ±12 V amp → internal speaker, Mac +5 V → Pi. Pi 4 preferred (older Pis can't hit the 15.6672 MHz pixel clock). KiCad 10, 2-layer, 65 × 56.5 mm.
+**A Raspberry Pi HAT that plugs into the Macintosh Plus analog-board harness in place of the logic board: it drives the built-in CRT and speaker and runs the Pi from the Mac's own power supply.**
+
+<img src="assets/pcb-iso.png" alt="3D render of the shield: the 40-pin Pi socket along the far edge, logic and audio parts in the middle, and the 11-pin harness header along the near edge" width="640">
+
+</div>
+
+> [!CAUTION]
+> Untested on hardware. The analog board carries mains and CRT high voltage. Do the [bench checks](#bench-checks-before-the-crt) before connecting the CRT.
+
+Pi 4 preferred (older Pis can't hit the 15.6672 MHz pixel clock). KiCad 10, 2-layer, 65 × 56.5 mm.
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/structure-dark.svg">
+  <img alt="The Pi's DPI sync pins feed the shield's sync stage, which drives /HSYNC and /VSYNC on J1-3 and J1-5 to the analog board's sweep. DPI blue bits 4 to 7 feed the video stage, 1-bit inverter or grey ladder, to /VIDEO on J1-1. I2S and the GPIO 26 enable feed the PCM5102A and OPA1622 audio stage, which drives the internal speaker on J1-4 and takes ±12 V from J1-8 and J1-10. The Mac's +5 V on J1-6 passes through a polyfuse, TVS and ideal diode to the Pi's 5 V rail." src="assets/structure-light.svg">
+</picture>
+
+<p align="center"><img src="assets/pcb-top.png" alt="Top view of the board" width="560"></p>
 
 ## J1 harness (analog board J4, Molex KK 396, pin 2 = key)
 

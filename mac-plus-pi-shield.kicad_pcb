@@ -1442,7 +1442,7 @@
 			(uuid "7f4f81c0-7be6-4150-b494-fc22b61ff098")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2580,7 +2580,7 @@
 			(uuid "708a725d-9c88-43e5-8730-33079699982b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5328,7 +5328,7 @@
 			(uuid "a94eb95c-1654-444c-adc1-297ebe491d50")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12008,7 +12008,7 @@
 			(uuid "80cd8514-111b-4019-9307-8dea023eea82")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/Fuse_1812_4532Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15645,7 +15645,7 @@
 			(uuid "5672f97a-a3e0-4df4-a125-80f28ea78ff3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_KK-396_A-41791-0011_1x11_P3.96mm_Vertical.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/Molex_KK-396_1x11_P3.96mm_Vertical_Pin2Removed.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17192,7 +17192,7 @@
 			(uuid "8f8c6e76-86ab-4695-87ca-5f80632c59e5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17384,7 +17384,7 @@
 			(uuid "2145a38b-f3c8-45d9-9efb-6bf18ff42c7d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
+		(model "${KIPRJMOD}/MacPlusShield.3dshapes/TestPoint_Keystone_5015_Micro_Mini.step"
 			(offset
 				(xyz 0 0 0)
 			)
